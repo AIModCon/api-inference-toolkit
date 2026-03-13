@@ -5,13 +5,11 @@ This repository contains Python scripts for running model inference using APIs f
 ## Repository Structure
 
 ```
-Inference/
+.
+└── Inference/
+    ├── AmSC
+    └── CBorgLBL 
 ```
-
-- **Inference/** – Command-line Python scripts and examples for running inference using models hosted on:
-  - American Science Cloud (AmSC)
-  - CBorg (LBL)
-
 ## Overview
 
 The scripts in this repository demonstrate how to send prompts to remotely hosted models using API endpoints and retrieve the generated responses. They are intended as simple utilities for experimentation, benchmarking, and automated evaluation workflows.
